@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2025-09-10T12:19:58.265427" rpa="false" schemaversion="5">
+<suite id="s1" name="BankSystemTest" source="C:\Users\HPi\PycharmProjects\PythonProject2\RobotFrameworkLearning\Desktop_Automation_Tests\BankSystemTest.robot">
+<test id="s1-t1" name="Open Bank System Application and Fill Registration Details" line="11">
+<kw name="Launch BankSystem Application" owner="bank_system_resource" type="SETUP">
+<kw name="Launch Application" owner="FlaUILibrary">
+<arg>${application_exe_path}</arg>
+<doc>Launches an application.</doc>
+<status status="PASS" start="2025-09-10T12:19:59.388930" elapsed="0.957688"/>
+</kw>
+<status status="PASS" start="2025-09-10T12:19:59.387879" elapsed="0.958977"/>
+</kw>
+<kw name="Navigate to Registration Page" owner="bank_system_resource">
+<kw name="Click" owner="FlaUILibrary">
+<arg>//Button[@AutomationId='button1']</arg>
+<doc>Left click to element by an XPath.</doc>
+<status status="PASS" start="2025-09-10T12:20:00.347419" elapsed="0.987455"/>
+</kw>
+<status status="PASS" start="2025-09-10T12:20:00.347088" elapsed="0.988129"/>
+</kw>
+<kw name="Fill the user registration details" owner="Registration_page">
+<kw name="Set Text To Textbox" owner="FlaUILibrary">
+<arg>//Edit[@AutomationId='InFName']</arg>
+<arg>Somanath</arg>
+<doc>Inputs value to a textbox module.</doc>
+<status status="PASS" start="2025-09-10T12:20:01.335880" elapsed="0.418162"/>
+</kw>
+<kw name="Set Text To Textbox" owner="FlaUILibrary">
+<arg>//Edit[@AutomationId='InLName']</arg>
+<arg>Jadhav</arg>
+<doc>Inputs value to a textbox module.</doc>
+<status status="PASS" start="2025-09-10T12:20:01.754336" elapsed="0.260945"/>
+</kw>
+<kw name="Click" owner="FlaUILibrary">
+<arg>//ComboBox[@AutomationId='InAge']//Button[@Name='Open']</arg>
+<doc>Left click to element by an XPath.</doc>
+<status status="PASS" start="2025-09-10T12:20:02.015790" elapsed="6.332898"/>
+</kw>
+<kw name="Click" owner="FlaUILibrary">
+<arg>//ListItem[@Name='33']</arg>
+<doc>Left click to element by an XPath.</doc>
+<status status="PASS" start="2025-09-10T12:20:08.349898" elapsed="0.537090"/>
+</kw>
+<kw name="Click" owner="FlaUILibrary">
+<arg>//ComboBox[@AutomationId='InCountry']//Button[@Name='Open']</arg>
+<doc>Left click to element by an XPath.</doc>
+<status status="PASS" start="2025-09-10T12:20:08.887257" elapsed="3.922950"/>
+</kw>
+<kw name="Select Combobox Item By Name" owner="FlaUILibrary">
+<arg>//ComboBox[@AutomationId='InCountry']</arg>
+<arg>${country_name}</arg>
+<doc>Selects item from combobox with given name.
+Combobox will be automatic collapsed after selection is done.</doc>
+<status status="PASS" start="2025-09-10T12:20:12.810865" elapsed="0.453412"/>
+</kw>
+<kw name="Set Text To Textbox" owner="FlaUILibrary">
+<arg>//Edit[@AutomationId='InPhone']</arg>
+<arg>8788337307</arg>
+<doc>Inputs value to a textbox module.</doc>
+<status status="PASS" start="2025-09-10T12:20:13.264516" elapsed="0.255592"/>
+</kw>
+<kw name="Set Text To Textbox" owner="FlaUILibrary">
+<arg>//Edit[@AutomationId='InEmail']</arg>
+<arg>spj@spj.com</arg>
+<doc>Inputs value to a textbox module.</doc>
+<status status="PASS" start="2025-09-10T12:20:13.520429" elapsed="0.237642"/>
+</kw>
+<kw name="Set Text To Textbox" owner="FlaUILibrary">
+<arg>//Edit[@AutomationId='InPass']</arg>
+<arg>Hello@123</arg>
+<doc>Inputs value to a textbox module.</doc>
+<status status="PASS" start="2025-09-10T12:20:13.758297" elapsed="0.203299"/>
+</kw>
+<kw name="Set Text To Textbox" owner="FlaUILibrary">
+<arg>//Edit[@AutomationId='InCard']</arg>
+<arg>8788337307</arg>
+<doc>Inputs value to a textbox module.</doc>
+<status status="PASS" start="2025-09-10T12:20:13.961878" elapsed="0.196743"/>
+</kw>
+<kw name="Set Checkbox State" owner="FlaUILibrary">
+<arg>//CheckBox[@AutomationId='VipCheck']</arg>
+<arg>${True}</arg>
+<doc>Set checkbox state to ${True} or ${False}</doc>
+<status status="PASS" start="2025-09-10T12:20:14.158933" elapsed="0.217957"/>
+</kw>
+<kw name="Click" owner="FlaUILibrary">
+<arg>//Button[@AutomationId='button1']</arg>
+<doc>Left click to element by an XPath.</doc>
+<status status="PASS" start="2025-09-10T12:20:14.377160" elapsed="0.282062"/>
+</kw>
+<status status="PASS" start="2025-09-10T12:20:01.335471" elapsed="13.324001"/>
+</kw>
+<kw name="Verify Confirmation Pop Up is Seen" owner="Registration_page">
+<kw name="Element Should Exist" owner="FlaUILibrary">
+<msg time="2025-09-10T12:20:23.451413" level="INFO">test_desktop-j7u7jbe_open_bank_system_application_and_fill_registration_details_1757487023197.jpg</msg>
+<msg time="2025-09-10T12:20:23.455665" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="test_desktop-j7u7jbe_open_bank_system_application_and_fill_registration_details_1757487023197.jpg"&gt;&lt;img src="test_desktop-j7u7jbe_open_bank_system_application_and_fill_registration_details_1757487023197.jpg" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-10T12:20:23.456821" level="FAIL">FlaUiError: Element from XPath '//Window[@Name='Congratulations']' could not be found</msg>
+<arg>//Window[@Name='Congratulations']</arg>
+<doc>Checks if element exists. If element exists True will be returned otherwise False.
+If element could not be found by xpath False will be returned.</doc>
+<status status="FAIL" start="2025-09-10T12:20:14.660411" elapsed="8.805041">FlaUiError: Element from XPath '//Window[@Name='Congratulations']' could not be found</status>
+</kw>
+<kw name="Get Text From Textbox" owner="FlaUILibrary">
+<var>${pop_up_msg}</var>
+<arg>//Text[@AutomationId='65535']</arg>
+<doc>Return text from textbox element.</doc>
+<status status="NOT RUN" start="2025-09-10T12:20:23.465781" elapsed="0.000144"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${pop_up_msg}</arg>
+<arg>You Have Been Registered Successfully You Can Login Now!</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="NOT RUN" start="2025-09-10T12:20:23.466119" elapsed="0.000137"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${pop_up_msg}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2025-09-10T12:20:23.466432" elapsed="0.000125"/>
+</kw>
+<kw name="Click" owner="FlaUILibrary">
+<arg>//Button[@Name='OK']</arg>
+<doc>Left click to element by an XPath.</doc>
+<status status="NOT RUN" start="2025-09-10T12:20:23.466725" elapsed="0.000098"/>
+</kw>
+<status status="FAIL" start="2025-09-10T12:20:14.659848" elapsed="8.807165">FlaUiError: Element from XPath '//Window[@Name='Congratulations']' could not be found</status>
+</kw>
+<kw name="Close BankSystem Application" owner="bank_system_resource" type="TEARDOWN">
+<kw name="Click" owner="FlaUILibrary">
+<arg>//Button[@Name='Exit']</arg>
+<doc>Left click to element by an XPath.</doc>
+<status status="PASS" start="2025-09-10T12:20:23.467856" elapsed="0.834220"/>
+</kw>
+<kw name="Click" owner="FlaUILibrary">
+<msg time="2025-09-10T12:20:33.519342" level="INFO">test_desktop-j7u7jbe_open_bank_system_application_and_fill_registration_details_1757487033474.jpg</msg>
+<msg time="2025-09-10T12:20:33.519767" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="test_desktop-j7u7jbe_open_bank_system_application_and_fill_registration_details_1757487033474.jpg"&gt;&lt;img src="test_desktop-j7u7jbe_open_bank_system_application_and_fill_registration_details_1757487033474.jpg" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-10T12:20:33.520921" level="FAIL">FlaUiError: Element from XPath '//Button[@Name='Yes']' could not be found</msg>
+<arg>//Button[@Name='Yes']</arg>
+<doc>Left click to element by an XPath.</doc>
+<status status="FAIL" start="2025-09-10T12:20:24.303427" elapsed="9.221280">FlaUiError: Element from XPath '//Button[@Name='Yes']' could not be found</status>
+</kw>
+<status status="FAIL" start="2025-09-10T12:20:23.467405" elapsed="10.057522">FlaUiError: Element from XPath '//Button[@Name='Yes']' could not be found</status>
+</kw>
+<status status="FAIL" start="2025-09-10T12:19:59.383893" elapsed="34.141135">FlaUiError: Element from XPath '//Window[@Name='Congratulations']' could not be found
+
+Also teardown failed:
+FlaUiError: Element from XPath '//Button[@Name='Yes']' could not be found</status>
+</test>
+<test id="s1-t2" name="print table data" line="16">
+<kw name="Launch BankSystem Application" owner="bank_system_resource" type="SETUP">
+<kw name="Launch Application" owner="FlaUILibrary">
+<arg>${application_exe_path}</arg>
+<doc>Launches an application.</doc>
+<status status="PASS" start="2025-09-10T12:20:33.526440" elapsed="0.030629"/>
+</kw>
+<status status="PASS" start="2025-09-10T12:20:33.526156" elapsed="0.031126"/>
+</kw>
+<kw name="Get Text From Textbox" owner="FlaUILibrary">
+<msg time="2025-09-10T12:20:42.973091" level="INFO">test_desktop-j7u7jbe_print_table_data_1757487042917.jpg</msg>
+<msg time="2025-09-10T12:20:42.973493" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="test_desktop-j7u7jbe_print_table_data_1757487042917.jpg"&gt;&lt;img src="test_desktop-j7u7jbe_print_table_data_1757487042917.jpg" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-10T12:20:42.975573" level="FAIL">FlaUiError: Element from XPath '//Edit[@Name='Log Row 0']' could not be found</msg>
+<var>${data}</var>
+<arg>//Edit[@Name='Log Row 0']</arg>
+<doc>Return text from textbox element.</doc>
+<status status="FAIL" start="2025-09-10T12:20:33.557483" elapsed="9.421940">FlaUiError: Element from XPath '//Edit[@Name='Log Row 0']' could not be found</status>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${data}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2025-09-10T12:20:42.979686" elapsed="0.000107"/>
+</kw>
+<kw name="Close BankSystem Application" owner="bank_system_resource" type="TEARDOWN">
+<kw name="Click" owner="FlaUILibrary">
+<arg>//Button[@Name='Exit']</arg>
+<doc>Left click to element by an XPath.</doc>
+<status status="PASS" start="2025-09-10T12:20:42.980344" elapsed="0.848875"/>
+</kw>
+<kw name="Click" owner="FlaUILibrary">
+<msg time="2025-09-10T12:20:53.068336" level="INFO">test_desktop-j7u7jbe_print_table_data_1757487053026.jpg</msg>
+<msg time="2025-09-10T12:20:53.068727" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="test_desktop-j7u7jbe_print_table_data_1757487053026.jpg"&gt;&lt;img src="test_desktop-j7u7jbe_print_table_data_1757487053026.jpg" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-10T12:20:53.069859" level="FAIL">FlaUiError: Element from XPath '//Button[@Name='Yes']' could not be found</msg>
+<arg>//Button[@Name='Yes']</arg>
+<doc>Left click to element by an XPath.</doc>
+<status status="FAIL" start="2025-09-10T12:20:43.829616" elapsed="9.241886">FlaUiError: Element from XPath '//Button[@Name='Yes']' could not be found</status>
+</kw>
+<status status="FAIL" start="2025-09-10T12:20:42.980063" elapsed="10.091641">FlaUiError: Element from XPath '//Button[@Name='Yes']' could not be found</status>
+</kw>
+<status status="FAIL" start="2025-09-10T12:20:33.525743" elapsed="19.546065">FlaUiError: Element from XPath '//Edit[@Name='Log Row 0']' could not be found
+
+Also teardown failed:
+FlaUiError: Element from XPath '//Button[@Name='Yes']' could not be found</status>
+</test>
+<status status="FAIL" start="2025-09-10T12:19:58.299578" elapsed="54.772886"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="2" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="BankSystemTest" id="s1" pass="0" fail="2" skip="0">BankSystemTest</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

@@ -1,0 +1,45 @@
+==============================================================================
+Page Object Model                                                             
+==============================================================================
+Page Object Model.PageObjectTest :: To validate the Login form                
+==============================================================================
+Validate UnSuccessful Login                                             
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\HPi\PycharmProjects\PythonProject2\RobotFrameworkLearning\Page_Object_Model\PageObjectTest.robot:20
+    T:  Validate UnSuccessful Login    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\HPi\PycharmProjects\PythonProject2\RobotFrameworkLearning\Page_Object_Model\PageObjectTest.robot:22
+      wait until Element is located in the page    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\HPi\PycharmProjects\PythonProject2\RobotFrameworkLearning\Page_Object_Model\LoginPage.robot:15
+      Wait Until Element Is Visible    ${error_msg_login}
+      |  ${error_msg_login} = css:.alert-danger (str)
+______________________________________________________________________________
+| FAIL |
+Element 'css:.alert-danger' not visible after 5 seconds.
+------------------------------------------------------------------------------
+Validate Cards display in the Shopping page                           | PASS |
+------------------------------------------------------------------------------
+Fill the Login Details and Login Form                                   
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\HPi\PycharmProjects\PythonProject2\RobotFrameworkLearning\Page_Object_Model\PageObjectTest.robot:35
+    T:  Fill the Login Details and Login Form    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\HPi\PycharmProjects\PythonProject2\RobotFrameworkLearning\Page_Object_Model\PageObjectTest.robot:36
+      Fill the Login Details and Login Form    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\HPi\PycharmProjects\PythonProject2\RobotFrameworkLearning\Page_Object_Model\LoginPage.robot:24
+      Wait Until Element Is Visible    xpath=//div[@class='modal-content']
+______________________________________________________________________________
+| FAIL |
+Element 'xpath=//div[@class='modal-content']' not visible after 5 seconds.
+------------------------------------------------------------------------------
+Page Object Model.PageObjectTest :: To validate the Login form        | FAIL |
+3 tests, 1 passed, 2 failed
+==============================================================================
+Page Object Model                                                     | FAIL |
+3 tests, 1 passed, 2 failed
+==============================================================================
+Output:  C:\Users\HPi\PycharmProjects\PythonProject2\RobotFrameworkLearning\Page_Object_Model\pabot_results\0\output.xml

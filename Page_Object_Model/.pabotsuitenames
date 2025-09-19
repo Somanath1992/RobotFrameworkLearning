@@ -1,0 +1,5 @@
+datasources:585d63361b252a47382621bf51e9cac4e9185f34
+commandlineoptions:97d170e1550eee4afc0af065b78cda302a97674c
+suitesfrom:no-suites-from-option
+file:f2358eeebfa22be02fa0e974a47446f3c09356b9
+--suite Page Object Model.PageObjectTest
