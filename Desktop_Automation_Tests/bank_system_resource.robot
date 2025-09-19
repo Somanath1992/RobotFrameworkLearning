@@ -3,7 +3,7 @@ Documentation   Common Reusable Keywords Required for BankSystem Application
 Library     FlaUILibrary
 
 *** Variables ***
-${application_exe_path}     C:\\Users\\HPi\\Downloads\\FlaUIPractice-master\\FlaUIPractice\\BankSystem\\bin\\Release\\BankSystem.exe
+${application_exe_path}     C:\\Users\\<folder_name>\\Downloads\\FlaUIPractice-master\\FlaUIPractice\\BankSystem\\bin\\Release\\BankSystem.exe
 
 
 *** Keywords ***
